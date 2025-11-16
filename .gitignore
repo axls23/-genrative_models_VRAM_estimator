@@ -62,9 +62,3 @@ astronaut_horse.png
 static/astronaut_horse.png
 *.log
 *.sqlite
-/app.py
-/GEMINI.md
-/LICENSE
-/pyproject.toml
-/README.md
-/setup.py
